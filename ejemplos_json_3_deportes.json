@@ -1,0 +1,96 @@
+{
+    "version": 1,
+    "juego": "Adivina en qué estoy pensando",
+    "raiz": {
+        "tipo": "pregunta",
+        "texto": "¿Se juega con una pelota o balón?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Se juega principalmente en equipo de más de 4 jugadores por lado?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Se juega con los pies sin usar las manos (excepto el portero)?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Fútbol"
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se encesta el balón en un aro elevado?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Baloncesto"
+                    },
+                    "no": {
+                        "tipo": "pregunta",
+                        "texto": "¿Se golpea un balón por encima de una red sin dejarlo caer?",
+                        "si": {
+                            "tipo": "respuesta",
+                            "texto": "Voleibol"
+                        },
+                        "no": {
+                            "tipo": "respuesta",
+                            "texto": "Béisbol"
+                        }
+                    }
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Se utiliza una raqueta para golpear la pelota?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Tenis"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Golf"
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Se practica en el agua?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Se utiliza una tabla para deslizarse sobre las olas?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Surf"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Natación"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es un deporte de combate entre dos personas?",
+                "si": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se utilizan guantes acolchados y solo golpes de puño?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Boxeo"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Judo"
+                    }
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se utiliza una bicicleta?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Ciclismo"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Atletismo"
+                    }
+                }
+            }
+        }
+    }
+}

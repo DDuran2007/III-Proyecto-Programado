@@ -1,0 +1,88 @@
+{
+    "version": 1,
+    "juego": "Adivina en qué estoy pensando",
+    "raiz": {
+        "tipo": "pregunta",
+        "texto": "¿Es un dispositivo electrónico?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene pantalla propia?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Cabe fácilmente en el bolsillo y sirve para hacer llamadas?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Teléfono inteligente"
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Tiene teclado físico integrado y es portátil?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Computadora portátil"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Televisor"
+                    }
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Sirve para escuchar música o audio directamente en los oídos?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Audífonos"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Microondas"
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Se utiliza para escribir, dibujar o leer?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Tiene páginas encuadernadas con texto?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Libro"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Lápiz"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es un mueble para sentarse o dormir?",
+                "si": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se utiliza para dormir acostado?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Cama"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Silla"
+                    }
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Sirve para abrir cerraduras?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Llave"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Paraguas"
+                    }
+                }
+            }
+        }
+    }
+}

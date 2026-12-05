@@ -1,0 +1,96 @@
+{
+    "version": 1,
+    "juego": "Adivina en qué estoy pensando",
+    "raiz": {
+        "tipo": "pregunta",
+        "texto": "¿Es un platillo dulce o postre?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Se sirve frío o congelado?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Se sirve comúnmente en cono o vaso?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Helado"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Flan"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Se hornea con harina y lleva betún o cobertura?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Pastel"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Churros"
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Se prepara principalmente con masa o tortilla?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Es originario de Italia y lleva queso fundido encima?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Pizza"
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se dobla o enrolla con relleno salado?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Taco"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Empanada"
+                    }
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Lleva arroz como ingrediente principal?",
+                "si": {
+                    "tipo": "pregunta",
+                    "texto": "¿Lleva pescado crudo y alga nori?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Sushi"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Gallo pinto"
+                    }
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se sirve en un plato hondo con caldo caliente?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Sopa negra"
+                    },
+                    "no": {
+                        "tipo": "pregunta",
+                        "texto": "¿Lleva carne entre dos panes?",
+                        "si": {
+                            "tipo": "respuesta",
+                            "texto": "Hamburguesa"
+                        },
+                        "no": {
+                            "tipo": "respuesta",
+                            "texto": "Ensalada César"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

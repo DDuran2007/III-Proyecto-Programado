@@ -1,0 +1,88 @@
+{
+    "version": 1,
+    "juego": "Adivina en qué estoy pensando",
+    "raiz": {
+        "tipo": "pregunta",
+        "texto": "¿Se desplaza por tierra?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Circula sobre rieles?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Es subterráneo y urbano?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Metro"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Tren"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Tiene motor?",
+                "si": {
+                    "tipo": "pregunta",
+                    "texto": "¿Tiene dos ruedas?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Motocicleta"
+                    },
+                    "no": {
+                        "tipo": "pregunta",
+                        "texto": "¿Transporta a decenas de pasajeros en rutas públicas?",
+                        "si": {
+                            "tipo": "respuesta",
+                            "texto": "Autobús"
+                        },
+                        "no": {
+                            "tipo": "respuesta",
+                            "texto": "Automóvil"
+                        }
+                    }
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Se impulsa pedaleando?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Bicicleta"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Patineta"
+                    }
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Vuela por el aire?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Tiene hélices superiores y puede despegar verticalmente?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Helicóptero"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Avión"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Viaja completamente sumergido bajo el agua?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Submarino"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Barco"
+                }
+            }
+        }
+    }
+}

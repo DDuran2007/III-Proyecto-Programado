@@ -1,0 +1,104 @@
+{
+    "version": 1,
+    "juego": "Adivina en que estoy pensando",
+    "raiz": {
+        "tipo": "pregunta",
+        "texto": "¿Es un mamífero?",
+        "si": {
+            "tipo": "pregunta",
+            "texto": "¿Vive principalmente en el agua?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Es el animal más grande del planeta?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Ballena azul"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Delfín"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Es un animal doméstico común en hogares?",
+                "si": {
+                    "tipo": "pregunta",
+                    "texto": "¿Maúlla?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Gato"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Perro"
+                    }
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Tiene melena y ruge?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "León"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Elefante"
+                    }
+                }
+            }
+        },
+        "no": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene plumas?",
+            "si": {
+                "tipo": "pregunta",
+                "texto": "¿Puede volar?",
+                "si": {
+                    "tipo": "respuesta",
+                    "texto": "Águila"
+                },
+                "no": {
+                    "tipo": "respuesta",
+                    "texto": "Pingüino"
+                }
+            },
+            "no": {
+                "tipo": "pregunta",
+                "texto": "¿Vive exclusivamente bajo el agua y respira por branquias?",
+                "si": {
+                    "tipo": "pregunta",
+                    "texto": "¿Tiene esqueleto cartilaginoso y varias hileras de dientes?",
+                    "si": {
+                        "tipo": "pregunta",
+                        "texto": "habitan tanto en agua dulce como salada",
+                        "si": {
+                            "tipo": "respuesta",
+                            "texto": "pez"
+                        },
+                        "no": {
+                            "tipo": "respuesta",
+                            "texto": "Tiburón"
+                        }
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Pez payaso"
+                    }
+                },
+                "no": {
+                    "tipo": "pregunta",
+                    "texto": "¿Tiene caparazón duro?",
+                    "si": {
+                        "tipo": "respuesta",
+                        "texto": "Tortuga"
+                    },
+                    "no": {
+                        "tipo": "respuesta",
+                        "texto": "Cocodrilo"
+                    }
+                }
+            }
+        }
+    }
+}
